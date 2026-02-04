@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>3D Glyph Lattice - Three.js + OpenType.js</title>
+		<style>
+			body {
+				margin: 0;
+				overflow: hidden;
+			}
+			.slider-label {
+				position: absolute;
+				color: black;
+				font-family: sans-serif;
+			}
+		</style>
+
+		<!-- Import map -->
+		<script type="importmap">
+			{
+				"imports": {
+					"three": "https://cdn.jsdelivr.net/npm/three@0.155.0/build/three.module.js",
+					"three/OrbitControls": "https://cdn.jsdelivr.net/npm/three@0.155.0/examples/jsm/controls/OrbitControls.js",
+					"opentype": "https://unpkg.com/opentype.js/dist/opentype.module.js",
+					"lil-gui": "https://cdn.jsdelivr.net/npm/lil-gui@0.19/+esm",
+					"three/SVGRenderer": "https://cdn.jsdelivr.net/npm/three@0.155.0/examples/jsm/renderers/SVGRenderer.js"
+				}
+			}
+		</script>
+	</head>
+	<body>
+		<!-- Load the main sketch as a module -->
+		<script type="module" src="sketch.js"></script>
+	</body>
+</html>
